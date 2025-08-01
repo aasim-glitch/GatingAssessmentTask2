@@ -1,0 +1,141 @@
+*{
+    margin: auto;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+body{
+    background-color: bisque;
+    background-image: url("./Images/bg2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.mainContainer {
+  width: 600px;
+
+  margin: 10vh auto;
+  padding: 5vh;
+
+  background-color: rgb(59, 244, 118);
+
+  border-radius: 8px;
+  border: 2px solid black;
+}
+
+.mainContainer h2{
+  font-size: 4.5vh;
+  padding-bottom: 3vh;
+}
+
+/* Adding Tasks */
+
+.insertNewTask {
+  display: flex;
+
+  margin-bottom: 2vh;
+}
+
+.insertNewTask input {
+  padding: 8px;
+  font-size: 16px;
+
+  width: 30vw;
+}
+
+.insertNewTask button {
+  padding: 8px 16px;
+
+  border: 1px solid black;
+}
+
+/* Displaying Tasks */
+
+.taskDisplay {
+  padding: 0;
+
+  border: 1px solid black;
+}
+
+.taskDisplay li {
+  background: white;
+
+  padding: 10px;
+  border-radius: 4px;
+
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.taskDisplay li.completed span {
+  text-decoration: line-through;
+  color: #706868;
+}
+
+/* Actions that we can perform on the Task */
+
+.actions button {
+  margin-left: 8px;
+}
+
+.actions .delete {
+  color: red;
+}
+
+.noTasks {
+  text-align: center;
+  color: #4f4444;
+}
+
+.loading {
+  color: #007bff;
+  text-align: center;
+}
+
+/* Deleting the Task */
+
+.deletePrompt {
+  background-color:rgb(59, 244, 118);
+;
+
+  padding: 2vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dP-content {
+  background: white;
+
+  padding: 20px;
+  border: 1px solid black;
+
+  border-radius: 6px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .insertNewTask {
+    flex-direction: column;
+    width: 40%;
+  }
+
+  .insertNewTask input {
+    width: 90%;
+  }
+
+  .insertNewTask button {
+    margin: 2vh;
+  }
+
+  .actions {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .actions button {
+    margin-top: 4px;
+  }
+}
